@@ -13,16 +13,12 @@ Evaluate four concurrent product experiments across key conversion stages (`begi
 ---
 
 ### 📊 Key Findings
-* **Test 1 delivers a strong checkout uplift:** Variant 2 achieved statistically significant gains across three checkout funnel stages: `add_payment_info` (+12.5%, p = 0.00009), `begin_checkout` (+6.7%, p = 0.0029), and `add_shipping_info` (+6.6%, p = 0.0092), while `new_account` remained flat (-3.4%, p = 0.12).
-* **Test 2 shows no statistically significant impact:** All four target metrics shifted slightly upward (+1.2% to +3.6%), but none reached statistical significance (p > 0.21 across all metrics).
-* **Tests 3 and 4 negatively affect conversion:** Test 3 showed a statistically significant drop in `begin_checkout` (-3.4%, p = 0.012), while Test 4 (largest sample of 210.2k sessions) declined across all metrics (-2.4% to -3.5%), with significant drops in `new_account` (-3.4%, p = 0.018) and `begin_checkout` (-2.4%, p = 0.046).
+* **Only Test 1 delivered positive checkout gains:** Test 1 significantly increased `add_payment_info` (+12.5%, p = 0.00009), `begin_checkout` (+6.7%, p = 0.0029), and `add_shipping_info` (+6.6%, p = 0.0092), whereas Test 2 showed no statistically significant changes (p > 0.21) and Tests 3 and 4 caused significant conversion drops in `begin_checkout` (-3.4% and -2.4%) and `new_account` (-3.4% in Test 4).
 
 ---
 
 ### 💡 Business Recommendations
-* **Roll out Test 1 changes to production:** Implement Variant 2 from Test 1 as it drives consistent, statistically significant improvements throughout the checkout funnel without relying on new account registrations.
-* **Stop Tests 3 and 4 immediately:** Roll back or terminate Variants in Tests 3 and 4 to prevent ongoing conversion losses at checkout and registration stages.
-* **Extend or conclude Test 2:** Keep Test 2 running only if a smaller minimum detectable effect (MDE) is business-critical; otherwise, stop the experiment and reallocate traffic to higher-impact hypotheses.
+* **Roll out Test 1 and stop the remaining variants:** Deploy Variant 2 from Test 1 to production to capture checkout funnel gains, immediately terminate Tests 3 and 4 to prevent conversion losses, and stop or extend Test 2 only if a smaller effect size is required.
 
 ---
 
